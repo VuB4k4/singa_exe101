@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Global radius overrides to make them a little bit less curved */
+  --radius-3xl: 1.25rem;
+  --radius-2xl: 0.875rem;
+  --radius-xl: 0.625rem;
+  --radius-lg: 0.4375rem;
+  --radius-md: 0.3125rem;
+  --radius-sm: 0.1875rem;
+  --radius-xs: 0.0625rem;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-200 font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
